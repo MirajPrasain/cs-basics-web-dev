@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style> 
+  .body{ 
+    display:flex; 
+    justify-content: center;
+    align-items: center;
+  }
+
+  .container { 
+    background-color: lightblue;
+    width:800px;
+    height: 800px;
+
+    margin: 100px;
+    padding: 20px;
+    
+
+
+    /* No need to use transitions when using keyframes */
+  }
+
+  .box, .boxTwo, .boxThree, .boxFour, .boxFive { 
+    background-color: lightcoral;
+    height:100px;
+    width: 100px;
+
+    margin:20px;
+  }
+
+.boxThree { 
+  background-color:purple;
+}
+
+.boxTwo{ 
+  background-color: red;
+}
+
+.boxFour { 
+  background-color: blueviolet;
+}
+
+.boxFive { 
+  background-color: yellow;
+}
+
+  @keyframes frontback {
+      0% { transform: scale(1.2) }
+      100% {transform: scale(1)}
+    }
+
+  .box:hover{ 
+    animation: frontback 2s ease-in-out 
+  }
+
+  @keyframes updown { 
+    0%, 100% { transform: translateY(0px)}
+    50% { transform: translateY(-10px)}
+  }
+
+  .boxFive:hover{ 
+    animation: updown 1s ease; } 
+    
+
+  .boxTwo:hover { 
+    animation: updown 0.2s ease-in-out;
+  }
+/* when clicked, it first moves back by 40px, then front by 200px. By default, it ends at orignal positon immediately*/
+  @keyframes slidein { 
+    0% { transform: translateX(-20px); }
+    100% { transform: translateX(200px);}
+  }
+
+  /* Default - returns to orignal positon immediately*/
+  .boxThree:hover { 
+    animation: slidein 2s 1; 
+    animation-iteration-count: 1;
+  }
+
+
+ /* animation fill mode - forwards - holds the 100%,(backwards: holds 0%/ animation starts form 0%) but returns to orignal when cursor is removed*/
+
+  .boxFour:hover{ 
+    animation: slidein 2s; 
+    animation-fill-mode: forwards ;
+    animation-iteration-count: 1;
+  }
+
+ 
+
+  </style>
+</head>
+<body>
+  <div class="container"> 
+    <div class="box">box</div>
+    <div class= "boxTwo">box2</div>
+    <div class="boxThree">box3</div>
+    <div class = "boxFour">box4</div>
+    <div class ="boxFive">box5 </div>
+
+  </div>
+
+  
+</body>
+</html>

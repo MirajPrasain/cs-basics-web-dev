@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 3 columns, 3 divs  -->
+    <div style = '
+        display:grid; 
+        grid-template-columns: 100px 100px 100px;'> 
+
+        <div style = "background-color:red;"> div1 </div>
+        <div style = "background-color: blue;"> div 2 </div>
+        <div style = "background-color:green;"> div3 </div>
+    </div>
+
+    <!-- 2 columns, 3 divs-->
+
+        <div style = '
+        display:grid;
+        grid-template-columns: 100px 100px ;
+        margin-top: 50px;'> 
+
+            <div style = "background-color:red;"> div1 </div>
+            <div style = "background-color: blue;"> div 2 </div>
+            <div style = "background-color:green;"> div3 </div>
+        </div>
+
+
+
+
+        <!-- 1 fr -->
+        <div style = '
+        display:grid;
+        grid-template-columns: 100px 1fr;
+        margin-top: 50px;'> 
+
+            <div style = "background-color:red;"> 100px </div>
+            <div style = "background-color: blue;"> 1fr </div>
+        </div>
+
+        <!-- 2 1frs -->
+        <div style = '
+        display:grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-top: 50px;'> 
+
+            <div style = "background-color:red;"> 100px </div>
+            <div style = "background-color: blue;"> 1fr</div>
+            <div style = "background-color: green;"> 1fr</div>
+        </div>
+
+        <!-- 3rd coloumn will be twice as wide as first column -->
+        <div style = '
+        display:grid;
+        grid-template-columns: 100px 1fr 2fr;
+        margin-top: 50px;'> 
+
+            <div style = "background-color:red;"> 100px </div>
+            <div style = "background-color: blue;"> 1fr</div>
+            <div style = "background-color: green;"> 2fr</div>
+        </div>
+       
+    
+       
+    
+
+</body>
+</html>
+
+

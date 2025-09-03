@@ -1,0 +1,17 @@
+def find_duplicate(nums): 
+  nums.sort()
+  newarray = []
+  l = len(nums) - 1
+  asum = l//2 * (1 + l)
+  dsum = sum(nums)
+  diff = dsum - asum 
+  for i in range(len(nums)): 
+    if nums[i]<diff:
+      i = i + 1
+      newarray.append(nums[i])
+  return newarray
+
+  
+print(find_duplicate([3,2,2,1,1]))
+
+

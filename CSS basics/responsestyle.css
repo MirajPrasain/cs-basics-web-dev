@@ -1,0 +1,71 @@
+.video-grid{ 
+
+  display: grid; 
+  grid-template-columns: 1fr 1fr 1fr ;
+  column-gap: 16px;
+  row-gap: 40px;
+
+/* Video grid is for laying out all videos */
+
+
+  
+}
+
+
+
+.video-info-grid{
+  display: grid; 
+  grid-template-columns: 50px 1fr;
+}
+
+
+
+.channel-pic-div{
+  vertical-align: top;
+}
+
+
+
+
+
+
+.thumbnail-pic { 
+  width:100%;
+  border-radius: 25px; 
+}
+
+.author-pic { 
+  width: 90%;
+  border-radius: 50%;
+
+
+}
+
+
+.title { 
+  margin-top: 7px;  /* Adjusts space above the title */
+  margin-bottom: 10px;  /* Adjusts space below the title */
+  font-weight: bold; 
+  font-size: 15px;
+  line-height: 1.2; /* You can adjust this value for line spacing within the title itself */
+}
+
+.author {
+  margin-bottom: 4px; /* Adjusts space below the author */
+  color: gray;
+  font-size: 12px;
+}
+
+.stats {
+  margin-top: 0px; /* so that there is no default space between stats and author*/
+  color: gray;
+  font-size: 12px;
+}
+
+
+@media (max-width: 500px) { 
+  .video-grid{ 
+    display: grid; 
+    grid-template-columns: 1fr;
+  }
+}

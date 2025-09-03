@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .form-container{ 
+    width: 400px;
+
+    background: 
+    /* layer 1 /above */
+    linear-gradient(#2c061f, #4a0d45) padding-box,
+     /*layer 2 / below  */
+     linear-gradient(145deg, transparent 35%, #ff4500, #ff8c00) border-box;
+
+    /* transparent to allow background gradient to show through */
+    border:2px solid transparent; 
+    border-radius: 16px;
+
+
+    font-family: Geneva;
+    color:white;
+
+
+    display: flex;
+    flex-direction:column;
+    
+
+    } 
+
+    .form-group { 
+      display: flex;
+      flex-direction: column;
+      gap:20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <form class="form">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+      </div>
+      
+      <div class="form-group">
+        <button type="submit" class="form-submit-btn">Submit</button>
+      </div>
+    </form>
+  </div>
+  
+</body>
+</html>

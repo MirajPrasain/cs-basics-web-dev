@@ -1,0 +1,19 @@
+import numpy as np 
+
+randomarray1 = np.random.randn(4)  #4 random values close to zero
+#print(randomarray)
+
+randomarray2 = np.random.rand(5)  #5 random decimal numbers between 0 and 1 
+#print(randomarray2)
+
+
+randomarray3 = np.random.randint(10)  #any random number from 0 inclusive to 10 exclusive
+#print(randomarray3)
+
+randomarray4 = np.random.randint(2,10,3) #3 random numbers between 2 and 10
+print(randomarray4)
+
+randomarray5 = np.random.ranf(3)
+print(randomarray5)
+
+

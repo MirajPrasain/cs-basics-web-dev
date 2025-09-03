@@ -1,0 +1,171 @@
+
+.header{ 
+    height: 75px; 
+    /*flex*/ 
+    display:flex; 
+    flex-direction: row;
+    
+    align-items: center;  /* vertical alignment */ 
+    justify-content: space-between;  /* Making spaces even in between all 3 divs */
+
+    /*Positions */
+    position :fixed;    
+    top: 0;
+    left:0; 
+    right:0;
+    background-color: white;
+
+
+   
+}
+
+
+.left-section{ 
+    /* to align logos in the centre, convert this part to flexbox as well */
+    display:flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+
+
+.hamburgerlogo{
+    width: 24px;
+    height: 20px;
+
+    margin-left: 25px;
+    margin-right:20px;
+
+}
+
+
+.youtubelogo{
+    height: 20px;
+    width: 100px; 
+    margin-left: 25px;
+}
+
+
+
+
+.middle-section{
+    flex: 1;
+    
+    /*adjusting middle section by setting max width and margins. U can also set widths in left/right section and set mid seciton to occupy the remaining space */
+    max-width:700px;
+
+    
+
+    margin-left:-100px;
+    margin-right:30px;
+    
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+
+}
+
+
+.search-bar{ 
+    flex: 1;
+
+
+
+    height:36px;
+    max-width: 700px;
+
+    font-size : 16px;
+
+    border-width : 1px;
+    border-style: solid;
+    border-color: gray;
+
+    /* adjust font size of typed words in the search bar */
+}
+
+.search-bar::placeholder{ 
+    font-family : Roboto;
+    color: grey;
+    font-size : 16px;
+
+    padding-left: 10px; 
+    
+    
+}
+.search-icon-button{ 
+    height: 40px;
+    width: 40px; 
+
+    background-color: white;
+    border-style: solid; 
+    border-width:1px;
+
+    margin-left: -1px;
+
+
+}
+
+.mic-icon-button {
+    height: 40px;
+    width: 40px; /* Make the button wider to fit the mic image */
+
+    margin-left: 30px;
+    border-radius: 50%;
+    border-style : solid;
+    border-width: 1px;
+    background-color: white;
+
+    
+}
+
+.mic-icon-image{
+    height: 20px; /* Adjust the image size for better visibility */
+    width: 20px; /* Ensure the image fits nicely within the button */
+}
+
+.search-icon-image{
+    height:30px;
+    width:30px;
+
+
+}
+
+
+
+
+.right-section{
+   
+
+    display: flex; 
+    justify-content: start;
+    align-items: center;
+   
+}
+
+.createbutton{ 
+    height: 40px; 
+    width: 100px;
+     
+    border-style: solid;
+    border-radius: 40px; 
+
+    margin-left: -250px;
+
+    
+}
+
+
+.bellicon-img{ 
+    height :25px;
+    margin-left: 30px;
+
+}
+
+.user-profile{ 
+    height: 35px;
+    border-radius: 50%;
+    margin-left: 50px;
+}

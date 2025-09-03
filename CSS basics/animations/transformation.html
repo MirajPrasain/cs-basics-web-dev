@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style> 
+
+    .container { 
+      background-color: lightblue;
+      width: 300px;
+      height: 300px; 
+
+      margin: 100px;
+
+    }
+
+    .box, .boxTwo {
+      background-color: lightcoral;
+      width: 100px;
+      height: 100px;
+      margin: 20px;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     
+    
+      font-weight: bold;   
+      
+    
+     
+    }
+
+    .boxTwo { 
+      background-color: red;
+    }
+
+    .box:hover { 
+      transition: 0.5s ease-in-out;
+  
+      transform: scale(1.2);
+      transform: rotate(10deg);
+    }
+
+    .boxTwo:hover { 
+      transition: 0.5s ease-in-out; 
+
+      transform: scale(1.2, -1.2)
+      
+
+    }
+
+
+  
+    
+    
+    
+  </style> 
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="box">box</div>
+    <div class = "boxTwo">box 2</div>
+  </div>
+
+</body>
+</html>

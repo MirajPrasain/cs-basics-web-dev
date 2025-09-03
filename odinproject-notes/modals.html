@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modal Example</title>
+  <link rel="stylesheet" href="modals.css">
+</head>
+<body>
+  <button id="openModal">Open form</button>
+  <!-- the div below (myModal) is the entire page in red that covers the previous content -->
+   <!-- id is for targeting JS and class is for targeting CSS -->
+  <div id="myModal" class="modal">
+    <!-- the div below is the box in side the red page -->
+    <div class="modal-content">
+      <form>
+        <fieldset> 
+        <legend> User Information </legend> 
+        <div> 
+          <label for = "firstname">Enter First name </label>
+          <input type ="text" id = "first-name" name = "firstname"> 
+        </div> 
+        <div> 
+          <label for = "lastname">Enter Last name </label>
+          <input type = "text" id = "last-name" name = "lastname"> 
+        </div>
+
+        <div> 
+          <label for = "email"> Enter your mail  </label>
+          <input type = "email" id = "e-mail" name = "email"> 
+        </div>
+
+        <div> 
+          <label for = "password"> Enter your password </label>
+          <input type = "password" id = "pass-word" name = "password"> 
+        </div> 
+        </fieldset>
+      </form>
+
+      <button class = "submit-button" id = "submit-button">Submit</button>
+
+      <button class = "close-button" id = "close-button"> X </button>
+  </div>
+
+  <script src="modals.js"></script>
+</body>
+</html>

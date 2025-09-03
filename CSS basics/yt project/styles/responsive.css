@@ -1,0 +1,34 @@
+/* max width - UPTO , min-width - FROM  */
+/* Extra Small Devices - phone */
+@media (max-width: 576px) {  
+  .video-grid { 
+    display: grid; 
+    grid-template-columns: 1fr;
+  }
+
+  .body{ 
+    background-color: red;
+  }
+
+}
+
+/* Small Devices - tablets */
+@media (max-width: 768px) { 
+  .video-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+}
+
+/* Medium devices - Desktop */
+@media (max-width: 992px) { 
+
+
+}
+
+/* Large Devices - 1200p */
+@media (max-width: 2400px) { 
+
+}

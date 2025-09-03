@@ -1,0 +1,14 @@
+P{
+    font-family: Roboto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+
+body{
+    margin:0;   /* Removing default margin of 8px from all sides of the page */
+    padding-top: 70px;
+    height:3000px;
+
+
+}

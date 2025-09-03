@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- flexbox takes as much space as the text and will adjust according to the text i.e Flexible box, it maintains verticle alignment when text is added -->
+        <div style ="display: flex; flex-direction: row;">
+
+            <div style ="background-color:lightblue;"> div1 </div>
+            <div style = "background-color: lightpink ;"> div2 </div> 
+            <div style = "background-color: lightgreen;"> div3 </div>
+    
+        </div>
+
+
+        <div style="
+            display: flex;
+            flex-direction: row;
+            margin-top:100px; ">
+
+            <!-- width is set inside the respective div tags , not in style unlike grids -->
+
+            <div style ="background-color: lightblue; width:100px;">100px</div>  
+            <div style ="background-color: lightpink; flex:1 ">flex:1</div> 
+
+        </div>
+        <!--if both are flex, they get divided in the ratio of 1:2 -->
+        <div style = "display: flex; flex-direction: row; margin-top:100px;"> 
+            <div style = "background-color: lightblue; flex: 1;"> flex 1 </div>
+            <div style = "background-color: lightgreen; flex: 2;">flex 2</div>
+        </div>
+        <!-- Parent div for flex is where you mention display:flex -->
+        <div style = "
+        display: flex; 
+        flex-direction: row; 
+        margin-top:100px;
+
+        height:70px;
+        
+        border-width: 1px;
+        border-color: gray;
+        border-style: solid; 
+
+        justify-content: center;
+
+        "> 
+    <!-- the children div of parent flex container are the flex items -->
+            <div style ="background-color:lightgray; width: 100px;">100px</div>
+            <div style = "background-color: lightblue; width:100px;"> 100px </div>
+            <div style = "background-color: lightgreen; width: 100px;">100px</div>
+        </div>
+
+        <div style = " 
+            display: flex; 
+            flex-direction: row;
+
+            border-style: solid;
+            border-color:black;
+            margin-top: 100px;
+            
+            justify-content: center;   /* horizontal alignment */
+            align-items: center;     /* vertical alignment */
+            height:150px;
+
+             "> 
+
+        <div style = "background-color: gray; width:100px;"> First button </div>
+        <div style = "background-color:pink; width:100px;">Second button</div>
+
+
+        <div style = "
+        display: flex; 
+        flex-direction: row; 
+
+        flex-wrap: wrap;
+
+        margin-top:500px;
+
+
+
+        
+        height:70px;
+        
+        border-width: 1px;
+        border-color: gray;
+        border-style: solid; 
+
+
+        "> 
+    <!-- the children div of parent flex container are the flex items -->
+            <div style ="background-color:lightgray; width: 100px;">100px</div>
+            <div style = "background-color: lightblue; width:100px;"> 100px </div>
+            <div style = "background-color: lightgreen; width: 100px;">100px</div>
+        </div>
+</body> 
+</html>

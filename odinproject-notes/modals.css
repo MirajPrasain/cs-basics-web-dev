@@ -1,0 +1,46 @@
+.modal{ 
+  display: none;  /* this display becomes flex once open button is clicked */
+  
+  position: fixed; 
+  top: 0px;
+  left:0px;
+  right: 0px; /* or use width:100% */
+  bottom: 0px; /*or use height: 100% */
+
+  background-color: red; 
+  /*To make sure the model content appears on centre (with respect to modal screen), Use flex in parent*/
+  
+  align-items:center;
+  justify-content: center;
+  backdrop-filter: blur(5px); /* Adds a blur effect */
+}
+
+
+.modal-content{ 
+  /* use flex to adjust the alignments inside the container */
+  display:flex; 
+  align-items:center;
+  justify-content: center;
+
+  backdrop-filter: blur(10px);
+
+  background-color: lightblue;
+
+  /* to relatvely place the close button */
+  position:relative; 
+  /*Or use positions in child (instead of flexbox in parent*/ 
+  /* position: absolute; this position doesnt conflict with the relative position in the above line of code.
+  top:300px; 
+  bottom:300px;
+  left: 300px;
+  right: 300px; 
+   */
+
+}
+
+.close-button  { 
+  position: absolute; 
+  top:0px; 
+  right:0px;
+}
+

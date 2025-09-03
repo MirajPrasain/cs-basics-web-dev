@@ -1,0 +1,142 @@
+<!-- Css positions adds another dimension to the page -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positions Practice </title>
+</head>
+<body style = "
+    height: 3000px; 
+    width: 10000px;            
+    padding-top:100px;
+    padding-left: 80px; ">   
+  
+    
+
+    
+   
+    <div style =" 
+        background-color: black;
+        color: white;
+
+        position: fixed;     
+
+        
+        top:0;
+        left: 0;
+        right: 0;
+        height: 50px;
+
+
+
+        
+        ">
+        header
+    </div>
+
+
+    <div style = "
+        background-color: lightblue;
+        height:200px;
+        width:200px;
+        position: static;
+        ">
+    div1 
+    </div>
+
+    <div style  = "
+        background-color: lightpink;
+        height: 200px;
+        width: 200px; 
+        "> 
+    
+    div 2
+
+    </div>
+
+    <div style = "
+        position: fixed;  
+        background-color: orange;
+        top:50px;
+        left: 0;
+        bottom:0;
+        width: 50px;"> 
+
+        Sidebar
+    
+    </div>
+
+
+    <!-- Absolute positions -->
+
+    <div style= " 
+
+        position: absolute; 
+
+        background-color: red ;
+        color: white;" >
+
+     <!-- Wont be visible when scrolled up/down  -->
+
+    </div> 
+
+
+    <!-- fixed + absolute positioning -->
+
+    <div style = "
+
+        position:fixed; 
+        right:0;
+        top:50px;
+        bottom: 0;
+        width:70px;
+        
+        background-color: lightblue;"> 
+        rightbar 
+
+        
+        <div class ="cross" style ="
+        position:absolute;
+        top:0;
+        right:0;
+        
+        
+        background-color: red;
+        color:white;">
+        X 
+        </div>
+    </div>
+
+    <div style = " 
+        height: 200px; 
+        width: 200px;
+        background-color: lightseagreen;
+
+    
+        position: relative;"> 
+
+    div 3
+
+        <div style =" 
+            background-color: black;
+            color: white;
+
+            position:absolute;
+    
+            bottom: 10px;
+            right: 10px;
+    
+            ">
+            5:00
+        </div>
+    
+    </div>
+
+
+
+
+
+</body>
+</html>
